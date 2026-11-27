@@ -86,7 +86,7 @@ require('lazy').setup({
 
 vim.cmd.colorscheme('catppuccin')
 
-vim.lsp.enable({ 'ts_ls', 'pyright', 'tailwindcss', 'rust_analyzer', 'gopls' })
+vim.lsp.enable({ 'ts_ls', 'pyright', 'tailwindcss', 'rust_analyzer', 'gopls', 'zls' })
 
 vim.keymap.set('n', '<leader>nn', '<cmd>Lexplore<CR>', { desc = 'File explorer' })
 vim.keymap.set('n', '<leader>ff', '<cmd>Telescope find_files<CR>', { desc = 'Find files' })
